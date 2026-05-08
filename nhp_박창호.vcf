@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+N:박;창호;;;
+FN:박창호
+ORG:NHP Co., Ltd.
+TITLE:전략품질본부 과장
+TEL;CELL:010-3927-0617
+TEL;FAX;WORK:031-8059-8845
+EMAIL:gomch89@nhprecision.co.kr
+URL:https://www.nhprecision.co.kr
+ADR;WORK;LABEL="HUB";;초록로 627-9;화성시;향남읍;;대한민국
+ADR;WORK;LABEL="#1,2";;초록로 627-10;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#3,4,5";;정문송산로93번길 10-77;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#6,7";;정문송산로93번길 10-75;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#9";;정문송산로93번길 10-83;화성시;양감면;;대한민국
+END:VCARD

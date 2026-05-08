@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+N:조;현성;;;
+FN:조현성
+ORG:NHP Co., Ltd.
+TITLE:생산 과장
+TEL;CELL:010-9213-6949
+TEL;FAX;WORK:031-8059-8845
+EMAIL:smlee@nhprecision.co.kr
+URL:https://www.nhprecision.co.kr
+ADR;WORK;LABEL="HUB";;초록로 627-9;화성시;향남읍;;대한민국
+ADR;WORK;LABEL="#1,2";;초록로 627-10;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#3,4,5";;정문송산로93번길 10-77;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#6,7";;정문송산로93번길 10-75;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#9";;정문송산로93번길 10-83;화성시;양감면;;대한민국
+END:VCARD

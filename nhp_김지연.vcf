@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+N:김;지연;;;
+FN:김지연
+ORG:NHP Co., Ltd.
+TITLE:구매 팀장
+TEL;CELL:010-5375-9393
+TEL;FAX;WORK:031-8059-8845
+EMAIL:jykim@nhprecision.co.kr
+URL:https://www.nhprecision.co.kr
+ADR;WORK;LABEL="HUB";;초록로 627-9;화성시;향남읍;;대한민국
+ADR;WORK;LABEL="#1,2";;초록로 627-10;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#3,4,5";;정문송산로93번길 10-77;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#6,7";;정문송산로93번길 10-75;화성시;양감면;;대한민국
+ADR;WORK;LABEL="#9";;정문송산로93번길 10-83;화성시;양감면;;대한민국
+END:VCARD
